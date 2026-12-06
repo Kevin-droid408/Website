@@ -1,0 +1,338 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Corrected viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Bahlakoana Kevin Mosola | Portfolio</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header>
+        <nav class="navbar">
+
+            <h2 class="logo">My<span>Portfolio</span></h2>
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-toggle" id="menu-toggle"
+                    aria-label="Open navigation"
+                    aria-expanded="false">
+                ☰
+            </button>
+
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+
+        <div class="home-content reveal">
+
+            <p class="intro">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>
+                I am <span class="highlight">Bahlakoana Kevin Mosola.</span>
+            </h1>
+
+            <h2>
+                And I am a <span id="typing"></span>
+            </h2>
+
+            <p>
+                Welcome to my personal portfolio. I am passionate
+                about programming, technology and software development.
+                I enjoy solving problems and developing software solutions.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="#projects" class="btn primary-btn">
+                    View My Work
+                </a>
+
+                <a href="documents/my-cv.pdf"
+                   class="btn secondary-btn"
+                   download>
+                    Download CV
+                </a>
+
+            </div>
+
+            <!-- Social Media Links -->
+            <div class="social-links">
+
+                <a href="https://github.com/Kevin-droid408/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    GitHub
+                </a>
+
+                <a href="https://www.linkedin.com/in/bahlakoana-mosola-4487ab454/"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    LinkedIn
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Profile Picture -->
+        <div class="profile-image reveal">
+
+            <img src="images/profile.jpg"
+                 alt="Bahlakoana Kevin Mosola">
+
+        </div>
+
+    </section>
+
+
+    <!-- About Section -->
+    <section id="about" class="section">
+
+        <div class="section-heading reveal">
+
+            <p>GET TO KNOW ME</p>
+            <h2>About Me</h2>
+
+        </div>
+
+        <div class="about-content reveal">
+
+            <p>
+                My name is Bahlakoana Kevin Mosola. I was born and
+                raised in the Kingdom of Lesotho.
+            </p>
+
+            <p>
+                I am currently pursuing a Bachelor of Science in
+                Computer Science. I have a strong interest in
+                programming, software engineering, computer
+                architecture and web development.
+            </p>
+
+            <p>
+                I enjoy learning how computer systems work and
+                applying my knowledge to develop practical
+                software solutions.
+            </p>
+
+            <p>
+                My goal is to continuously improve my programming
+                skills and become a competent software developer.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+
+        <div class="section-heading reveal">
+
+            <p>MY TECHNICAL ABILITIES</p>
+            <h2>My Skills</h2>
+
+        </div>
+
+        <div class="skills-container reveal">
+
+            <div class="skill">
+                <h3>HTML</h3>
+                <p>Web Structure</p>
+            </div>
+
+            <div class="skill">
+                <h3>CSS</h3>
+                <p>Web Design</p>
+            </div>
+
+            <div class="skill">
+                <h3>JavaScript</h3>
+                <p>Web Development</p>
+            </div>
+
+            <div class="skill">
+                <h3>C++</h3>
+                <p>Object-Oriented Programming</p>
+            </div>
+
+            <div class="skill">
+                <h3>Python</h3>
+                <p>Programming</p>
+            </div>
+
+            <div class="skill">
+                <h3>SQL</h3>
+                <p>Database Management</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+
+        <div class="section-heading reveal">
+
+            <p>WHAT I HAVE BUILT</p>
+            <h2>My Projects</h2>
+
+        </div>
+
+        <div class="projects-container">
+
+
+            <!-- LIMO Project -->
+            <div class="project-card reveal">
+
+                <div class="project-icon">01</div>
+
+                <h3>LIMO Processor</h3>
+
+                <p>
+                    LIMO is a Sesotho-language processor and
+                    pipeline simulator derived from the RISC-V
+                    (RV32I) instruction set architecture.
+
+                    It assembles LIMO programs and executes them
+                    through a five-stage pipeline, displaying
+                    the datapath, control signals, hazards,
+                    forwarding and per-cycle statistics.
+                </p>
+
+                <a href="https://github.com/Kevin-droid408/LIMO"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project →
+                </a>
+
+            </div>
+
+
+            <!-- LMS Project -->
+            <div class="project-card reveal">
+
+                <div class="project-icon">02</div>
+
+                <h3>Moderated Learning Management System</h3>
+
+                <p>
+                    A C++ application designed to manage academic
+                    activities within an institution.
+
+                    It supports user management, departments,
+                    courses, student enrolments, assignments,
+                    submissions, grading and moderation of
+                    academic results.
+                </p>
+
+                <p class="project-extra">
+                    The system implements role-based access
+                    control for four user categories:
+                </p>
+
+                <ol>
+                    <li>Student</li>
+                    <li>Lecturer</li>
+                    <li>Head of Department</li>
+                    <li>Administrator</li>
+                </ol>
+
+                <a href="https://github.com/Kevin-droid408/CS4433-Moderated-Learning-Management-System"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+
+        <div class="section-heading reveal">
+
+            <p>GET IN TOUCH</p>
+            <h2>Contact Me</h2>
+
+        </div>
+
+        <div class="contact-content reveal">
+
+            <p>
+                Have a question, project idea or opportunity?
+                Feel free to get in touch.
+            </p>
+
+            <form id="contact-form">
+
+                <input type="text"
+                       name="name"
+                       placeholder="Your Name"
+                       required>
+
+                <input type="email"
+                       name="email"
+                       placeholder="Your Email"
+                       required>
+
+                <textarea name="message"
+                          placeholder="Your Message"
+                          required></textarea>
+
+                <button type="submit" class="btn primary-btn">
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            &copy; 2026 Bahlakoana Kevin Mosola.
+            All Rights Reserved.
+        </p>
+
+        <p>Designed and developed by me.</p>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
