@@ -6,7 +6,7 @@ const typingElement = document.getElementById("typing");
 const words = [
     "BSc Computer Science Student",
     "Programmer",
-    "Software Developer",
+    "LLM Developer",
     "Web Developer"
 ];
 
